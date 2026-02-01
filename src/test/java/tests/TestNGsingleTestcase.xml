@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="bStactDemo_TC001_Only" parallel="none">
+    <test name="Tc_001_TestCase">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <methods>
+              	<include name ="TC_001_Login_with_valid_credentials"></include>
+        	</methods>
+        </classes>    
+    </test>
+    <listeners>
+        <listener class-name="com.StarAgile.bStackDemo.Utils.ExtentReportListeners"/>
+    </listeners>
+</suite>

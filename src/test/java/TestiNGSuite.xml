@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name ="bStackDemo Suite">
+
+	<listeners>
+		<listener class-name="com.StarAgile.bStackDemo.Utils.ExtentReportListeners"> </listener>
+	</listeners>
+	
+	<test name ="Test Suite">
+		<classes>
+			<class name="tests.LoginTest"/>
+			<class name="tests.AddToCartTest"/>
+			<class name="tests.CheckOutTest"/>
+		</classes>
+	</test>
+</suite>

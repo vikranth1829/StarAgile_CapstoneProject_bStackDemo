@@ -1,0 +1,9 @@
+com\StarAgile\bStackDemo\Pages\LoginPage.class
+com\StarAgile\bStackDemo\Pages\ProductPage.class
+com\StarAgile\bStackDemo\Utils\ConfigReader.class
+com\StarAgile\bStackDemo\Pages\CheckoutPage.class
+com\StarAgile\bStackDemo\Utils\WebDriverFactory.class
+com\StarAgile\bStackDemo\Utils\ExtentReportListeners.class
+com\StarAgile\bStackDemo\Utils\WaitUtil.class
+com\StarAgile\bStackDemo\Pages\CartPage.class
+com\StarAgile\bStackDemo\Utils\BaseTest.class

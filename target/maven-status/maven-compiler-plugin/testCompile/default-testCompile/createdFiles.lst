@@ -1,0 +1,4 @@
+tests\AddToCartTest.class
+tests\CheckOutTest.class
+tests\LoginTest.class
+tests\TestData.class
